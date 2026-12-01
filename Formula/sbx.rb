@@ -1,8 +1,8 @@
 class Sbx < Formula
   desc "Build, run, and govern agents across the software development lifecycle"
   homepage "https://github.com/docker/sbx-releases"
-  url "https://github.com/docker/sbx-releases/releases/download/v0.54.1/DockerSandboxes-linux.tar.gz"
-  sha256 "98ebf37efac8def632439ae54a90a8cb76bd602ec470e839779487828857aeae"
+  url "https://github.com/docker/sbx-releases/releases/download/v0.55.0/DockerSandboxes-linux.tar.gz"
+  sha256 "82ba500e0da1c139bcef077f16a31840e04b19a0e29e32de50b0fc8e55fcec04"
 
   livecheck do
     url :stable
@@ -14,8 +14,8 @@ class Sbx < Formula
   depends_on :linux
 
   resource "sbx-arm64" do
-    url "https://github.com/docker/sbx-releases/releases/download/v0.54.1/DockerSandboxes-linux-arm64.tar.gz"
-    sha256 "9b7e4788a8ef8304a2bf5c781adb0aa5b6542c6f9d6318a53bd476e1e0998bf2"
+    url "https://github.com/docker/sbx-releases/releases/download/v0.55.0/DockerSandboxes-linux-arm64.tar.gz"
+    sha256 "ac105f946256bc9cf3ae321962c403e120ae3d1840468d504f26d522961cd1ae"
 
     livecheck do
       formula :parent
